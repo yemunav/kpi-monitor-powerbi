@@ -3,7 +3,7 @@
 **Independent client-style case study on public, anonymised data.** This is a portfolio project. It is not work done for an employer.
 
 **Tools:** Excel, Power Query, Power BI (DAX)
-**Data:** Brazilian E-Commerce Public Dataset by Olist (Kaggle). Licence: [add the licence name from the Kaggle dataset page]
+**Data:** Brazilian E-Commerce Public Dataset by Olist (Kaggle). Licence: [CC BY-NC-SA 4.0]
 
 ## Client brief (fictional)
 
@@ -89,4 +89,5 @@ The full list is on the `Assumptions` sheet.
 -  Power BI report: [download KPI_Monitor.pbix]([paste your link here](https://drive.google.com/file/d/1_VM1gppacyyE0Mpmyd8JkcTglTfTMKi3/view?usp=sharing))
 - `KPI_Controls.xlsx`: the control workbook
 - `raw_data/`: the original CSV files from Kaggle (follow the dataset licence when sharing)
-- Screenshots: [add screenshots of both report pages]
+- ![Executive Summary](executive_summary.png)
+![Data Health](data_health.png)
