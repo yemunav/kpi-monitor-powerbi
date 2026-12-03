@@ -86,7 +86,7 @@ The full list is on the `Assumptions` sheet.
 
 ## Files
 
-- `KPI_Monitor.pbix`: the Power BI report
+-  Power BI report: [download KPI_Monitor.pbix]([paste your link here](https://drive.google.com/file/d/1_VM1gppacyyE0Mpmyd8JkcTglTfTMKi3/view?usp=sharing))
 - `KPI_Controls.xlsx`: the control workbook
 - `raw_data/`: the original CSV files from Kaggle (follow the dataset licence when sharing)
 - Screenshots: [add screenshots of both report pages]
