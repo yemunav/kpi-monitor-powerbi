@@ -3,7 +3,7 @@
 **Independent client-style case study on public, anonymised data.** This is a portfolio project. It is not work done for an employer.
 
 **Tools:** Excel, Power Query, Power BI (DAX)
-**Data:** Brazilian E-Commerce Public Dataset by Olist (Kaggle). Licence: [CC BY-NC-SA 4.0]
+**Data:** Brazilian E-Commerce Public Dataset by Olist (Kaggle). Licence: CC BY-NC-SA 4.0
 
 ## Client brief (fictional)
 
