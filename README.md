@@ -86,8 +86,9 @@ The full list is on the `Assumptions` sheet.
 
 ## Files
 
--  Power BI report: [download KPI_Monitor.pbix]([paste your link here](https://drive.google.com/file/d/1_VM1gppacyyE0Mpmyd8JkcTglTfTMKi3/view?usp=sharing))
+- Power BI report: [download KPI_Monitor.pbix](https://drive.google.com/file/d/1_VM1gppacyyE0Mpmyd8JkcTglTfTMKi3/view?usp=sharing)
 - `KPI_Controls.xlsx`: the control workbook
-- `raw_data/`: the original CSV files from Kaggle (follow the dataset licence when sharing)
-- ![Executive Summary](executive_summary.png)
+- Data: the Brazilian E-Commerce Public Dataset by Olist, available on Kaggle
+
+![Executive Summary](executive_summary.png)
 ![Data Health](data_health.png)
